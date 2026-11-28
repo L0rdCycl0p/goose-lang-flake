@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "goose-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795825055,
+        "narHash": "sha256-xjh+PQecQHuNpvmY2VJYSPQbig88I3EI7g0MzA3hEbU=",
+        "owner": "aardappel",
+        "repo": "goose",
+        "rev": "96bc6e2d0efaa1dd87ec1b645d9f6a799590c242",
+        "type": "github"
+      },
+      "original": {
+        "owner": "aardappel",
+        "repo": "goose",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795546490,
+        "narHash": "sha256-fD1nLSQM8tFob51/thCOr49JIAIjoqybAY27/+hwZQI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "58d0d3e9d527ca7263be6a45d1f86eacdc700dab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "goose-src": "goose-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
